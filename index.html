@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bean & Brew, a fictional neighbourhood café with fresh coffee, pastries and a quiet place to work.">
+  <title>Bean &amp; Brew | Neighbourhood Café</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="#top">Bean &amp; Brew</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#features">Why us</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <p id="open-now" class="open-badge" aria-live="polite">Checking hours&hellip;</p>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="eyebrow">Fresh roasted &middot; Baked daily</p>
+        <h1 id="hero-title">Coffee worth slowing down for.</h1>
+        <p>Small-batch beans, fresh pastries and a warm corner to read, work or catch up with friends.</p>
+        <div class="button-row">
+          <a class="btn btn-primary" href="#pricing">See the menu</a>
+          <a class="btn btn-secondary" href="#visit">Find us</a>
+        </div>
+        <ul class="stats" aria-label="Café highlights">
+          <li><strong>4.8&#9733;</strong><span>Average rating</span></li>
+          <li><strong>25+</strong><span>Drinks</span></li>
+          <li><strong>8 AM</strong><span>Opens daily</span></li>
+        </ul>
+      </div>
+      <img src="images/hero.svg" alt="Illustration of a steaming cup of coffee on a saucer" width="400" height="300">
+    </section>
+
+    <section id="features" aria-labelledby="features-title">
+      <h2 id="features-title">Why people love us</h2>
+      <div class="feature-grid">
+        <article class="card">
+          <h3>Fresh roasted</h3>
+          <p>Beans roasted every week and ground to order for the best flavour.</p>
+        </article>
+        <article class="card">
+          <h3>Baked daily</h3>
+          <p>Croissants, muffins and cakes come out of the oven each morning.</p>
+        </article>
+        <article class="card">
+          <h3>Work friendly</h3>
+          <p>Free Wi-Fi, plenty of sockets and a quiet corner for focus time.</p>
+        </article>
+        <article class="card">
+          <h3>Community first</h3>
+          <p>Book clubs, open-mic evenings and student discounts every week.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="pricing" aria-labelledby="pricing-title">
+      <h2 id="pricing-title">Simple pricing</h2>
+      <div class="pricing-grid">
+        <article class="plan">
+          <h3>Single Cup</h3>
+          <p class="price">&#8377;120</p>
+          <ul>
+            <li>Any hot coffee</li>
+            <li>One free refill of filter</li>
+          </ul>
+          <a class="btn btn-secondary" href="#visit">Order</a>
+        </article>
+        <article class="plan featured">
+          <p class="tag">Most popular</p>
+          <h3>Coffee &amp; Bite</h3>
+          <p class="price">&#8377;220</p>
+          <ul>
+            <li>Any coffee</li>
+            <li>One pastry</li>
+            <li>Free Wi-Fi hour</li>
+          </ul>
+          <a class="btn btn-primary" href="#visit">Order</a>
+        </article>
+        <article class="plan">
+          <h3>Monthly Pass</h3>
+          <p class="price">&#8377;1,999</p>
+          <ul>
+            <li>One coffee a day</li>
+            <li>10% off food</li>
+          </ul>
+          <a class="btn btn-secondary" href="#visit">Join</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="reviews" aria-labelledby="reviews-title">
+      <h2 id="reviews-title">What our guests say</h2>
+      <div class="review-grid">
+        <figure class="review">
+          <blockquote><p>The best flat white in town and the croissants are unreal.</p></blockquote>
+          <figcaption>Aarav, regular since 2024</figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote><p>Quiet, bright and the Wi-Fi never drops. My go-to study spot.</p></blockquote>
+          <figcaption>Meera, college student</figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote><p>The Monthly Pass paid for itself in the first two weeks.</p></blockquote>
+          <figcaption>Rohan, freelance designer</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="visit" aria-labelledby="visit-title">
+      <h2 id="visit-title">Come say hello</h2>
+      <p>12 Garden Road, Sample City.</p>
+      <ul class="hours">
+        <li><span>Mon &ndash; Fri</span><span>8:00 AM &ndash; 9:00 PM</span></li>
+        <li><span>Sat &ndash; Sun</span><span>9:00 AM &ndash; 10:00 PM</span></li>
+      </ul>
+      <a class="btn btn-primary" href="mailto:hello@example.com">Email us</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Bean &amp; Brew. A fictional café made for a learning project.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
